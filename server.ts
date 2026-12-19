@@ -5,10 +5,10 @@ import { fileURLToPath } from 'url';
 import { GoogleGenAI, Type, FunctionDeclaration, ThinkingLevel } from '@google/genai';
 import { parseUniversalData, computeDatasetCacheKey } from './utils/dataParser';
 
-// Hybrid Gemini 4 model routing:
-// - FAST_MODEL (gemini-4-hydrogen): low-latency dataset summarization & SQL/search query planning
+// Hybrid Gemini model routing:
+// - FAST_MODEL (gemini-helium): low-latency dataset summarization & SQL/search query planning
 // - ANALYSIS_MODEL (gemini-4-neon): deep statistical reasoning & narrative synthesis
-const FAST_MODEL = 'gemini-4-hydrogen';
+const FAST_MODEL = 'gemini-helium';
 const ANALYSIS_MODEL = 'gemini-4-neon';
 import { computeInstantStatistics } from './utils/dataStatistics';
 import {
